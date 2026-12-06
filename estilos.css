@@ -99,12 +99,13 @@ button:hover {
 }
 .hero-cajas {
 	width: 100%;
-	min-height: 750px;
+	min-height: 650px;
 	padding: 60px 20px;
+	background-color: #1f1f1f;
 	background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.55)), url("Principal.png");
 	background-repeat: no-repeat;
-	background-position: top center;
-	background-size: cover;
+	background-position: center;
+	background-size: contain;
 	display: flex;
 	flex-direction: column;
 	justify-content: center;
