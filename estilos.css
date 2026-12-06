@@ -122,3 +122,33 @@ body {
 	border-radius: 10px;
 	display: block;
 }
+.hero-cajas {
+	width: 100%;
+	padding: 30px 20px;
+	background-image: linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.65)), url("Principal.png");
+	background-repeat: no-repeat;
+	background-position: center;
+	background-size: cover;
+}
+
+.hero-cajas-grid {
+	max-width: 1050px;
+	margin: 0 auto;
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+	gap: 32px;
+}
+
+.hero-cajas-grid p {
+	margin: 0;
+	color: #ffffff;
+	font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+	font-size: 1.05rem;
+	line-height: 1.6;
+	text-align: left;
+	background-color: rgba(255, 255, 255, 0.12);
+	backdrop-filter: blur(4px);
+	padding: 24px 28px;
+	border-radius: 20px;
+	border: 1px solid rgba(255, 255, 255, 0.35);
+}
