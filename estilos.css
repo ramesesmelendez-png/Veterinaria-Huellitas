@@ -2,8 +2,10 @@
 	margin: 0px;
 	padding: 0px;
 }
-bofy {
+body {
 	background-image: url("fondo.jfif");
+	background-size: cover;
+	background-position: center;
 }
 #encabezado {
 	width: 100%;
