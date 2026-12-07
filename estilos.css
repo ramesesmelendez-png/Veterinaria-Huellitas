@@ -2,7 +2,9 @@
 	margin: 0px;
 	padding: 0px;
 }
-
+bofy {
+	background-image: url("fondo.jfif");
+}
 #encabezado {
 	width: 100%;
 	height: 150px;
@@ -55,7 +57,6 @@ button:hover {
 #body p {
   margin: 0;
     font-family: sans-serif;
-  font-weight: 700 px;
 }
 
 .eslogan {
@@ -63,7 +64,6 @@ button:hover {
   font-size: 50px;
   text-align: center;
   color: #ffffff;
-  font-weight: bold
 }
 #mision table {
   border-collapse: separate;
@@ -128,9 +128,6 @@ button:hover {
 	grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
 	gap: 30px;
 	text-align: justify;
-}
-body{
-	background-image: url("fondo.jfif");
 }
 .hero-textos p {
 	color: #ffffff;
